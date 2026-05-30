@@ -1,0 +1,5 @@
+.env
+.env.local
+beszel_data/
+*.db
+*.log
